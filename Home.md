@@ -2,6 +2,7 @@ Welcome to the netops-tips wiki!
 
 # 監視ツール
 - [RRDtool](http://oss.oetiker.ch/rrdtool/index.en.html)
+- [Sensu](https://github.com/sensu/sensu)
 
 # 手順書作成ツール
 
