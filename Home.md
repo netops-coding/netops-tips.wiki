@@ -18,6 +18,11 @@ Welcome to the netops-tips wiki!
     - Tempalte設定画面が複雑。
     - Cacti職人が必要。
     - 過去データが時間集約される(RRDファイルの仕様)
+- [Prometheus](https://github.com/prometheus)
+
+--
+* データの収集, 蓄積(DB), 描画は疎結合にしておくべき?
+ * そこらへんMRTG, Cactiはどうなっている？
 
 # 手順書作成ツール
 - Python + Jinja2(Template Engine)でテキスト形式で出力
