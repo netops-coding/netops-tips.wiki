@@ -18,6 +18,7 @@ Welcome to the netops-tips wiki!
     - Tempalte設定画面が複雑。
     - Cacti職人が必要。
     - 過去データが時間集約される(RRDファイルの仕様)
+
 # 手順書作成ツール
 - Python + Jinja2(Template Engine)でテキスト形式で出力
   - good point
@@ -28,6 +29,7 @@ Welcome to the netops-tips wiki!
     - ITスキルの弱い人でも使ってくれる
   - bad point
     - ファイルが激重。開くたびにうんざり。
+
 # BGP関連ツール
 ## BGPデーモン
 - [Quagga](https://github.com/opensourcerouting/quagga)
