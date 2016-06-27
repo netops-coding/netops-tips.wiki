@@ -13,15 +13,10 @@ Welcome to the netops-tips wiki!
  * そこらへんMRTG, Cactiはどうなっている？
 
 # 手順書作成ツール
-## Template Engineでルータコンフィグ/手順書を自動生成
-  - 参考
-    - [Network Engineer のためのTemplate Engine活用術](http://qiita.com/taijijiji/items/3d9d113c056a4488c32e)
 ## Excel + マクロ
-
 ## Template Engineで手順書を自動生成
   - 参考
     - Python + Jinja2の例 [Network Engineer のためのTemplate Engine活用術](http://qiita.com/taijijiji/items/3d9d113c056a4488c32e)
-- Excel + マクロ
 
 # ルータ設定ツール
 ## SSH/Telnetツールを使ったルータ設定
