@@ -24,6 +24,7 @@ Welcome to the netops-tips wiki!
   - [rubyのNet::Telnetを使ってみた](http://qiita.com/goto_infamous/items/1774ac43881b37787176)
   - Python + Expectの例[ソフトウェアからルータにSSH(Exscript)で設定してみる](http://qiita.com/taijijiji/items/351c48a8a77ee56f6e79)
   - PHP + Telnetライブラリの例[PHPでもTelnetがしたい！](http://qiita.com/miyahan/items/bf992e7bbdda818e7a12)
+
 ## NETCONFを使ったルータ設定
  - 参考
 　　- [知ったかぶりしない NETCONF](http://codeout.hatenablog.com/entry/2014/10/24/230013)
