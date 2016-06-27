@@ -16,20 +16,25 @@ Welcome to the netops-tips wiki!
 ## Excel + マクロ
 ## Template Engineで手順書を自動生成
   - 参考
-    - Python + Jinja2の例 [Network Engineer のためのTemplate Engine活用術](http://qiita.com/taijijiji/items/3d9d113c056a4488c32e)
+    - [Network Engineer のためのTemplate Engine活用術](http://qiita.com/taijijiji/items/3d9d113c056a4488c32e)
+      - Python + Jinja2の例
 
 # ルータ設定ツール
 ## SSH/Telnetツールを使ったルータ設定
  - 参考
   - [rubyのNet::Telnetを使ってみた](http://qiita.com/goto_infamous/items/1774ac43881b37787176)
-  - Python + Expectの例[ソフトウェアからルータにSSH(Exscript)で設定してみる](http://qiita.com/taijijiji/items/351c48a8a77ee56f6e79)
-  - PHP + Telnetライブラリの例[PHPでもTelnetがしたい！](http://qiita.com/miyahan/items/bf992e7bbdda818e7a12)
+  - [ソフトウェアからルータにSSH(Exscript)で設定してみる](http://qiita.com/taijijiji/items/351c48a8a77ee56f6e79)
+    - Python + Expectの例
+  - [PHPでもTelnetがしたい！](http://qiita.com/miyahan/items/bf992e7bbdda818e7a12)
+    - PHP + Telnetライブラリの例
 
 ## NETCONFを使ったルータ設定
  - 参考
   - [知ったかぶりしない NETCONF](http://codeout.hatenablog.com/entry/2014/10/24/230013)
-  - Ruby + Juniper Networks 製の NETCONF client ライブラリ[やってみよう NETCONF](http://codeout.hatenablog.com/entry/2014/10/30/224405)
-  - Python + nclient [ソフトウェアからルータにNETCONF(ncclient)で設定してみる](http://qiita.com/taijijiji/items/394d6af5a71834c4e48a)
+  - [やってみよう NETCONF](http://codeout.hatenablog.com/entry/2014/10/30/224405)
+    - Ruby + Juniper Networks 製の NETCONF client ライブラリ
+  - [ソフトウェアからルータにNETCONF(ncclient)で設定してみる](http://qiita.com/taijijiji/items/394d6af5a71834c4e48a)
+    - Python + nclient 
 
 # BGP関連ツール
 ## BGPデーモン
