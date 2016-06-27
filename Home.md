@@ -4,20 +4,7 @@ Welcome to the netops-tips wiki!
 - [RRDtool](http://oss.oetiker.ch/rrdtool/index.en.html)
 - [Sensu](https://github.com/sensu/sensu)
 - [MRTG](http://oss.oetiker.ch/mrtg/index.en.html)
-  - good point
-  - bad point
-    - 合計グラフが作れない
 - [Cacti](http://www.cacti.net/)
-  - good point
-    - グラフ一覧画面が見やすい。
-    - 機器多くなった時にツリー表示できるの便利。
-  - bad point
-    - 合計グラフを作るとき(合計トラフィック出力など)がとても面倒
-    - ある時点でのトラフィック値を見たい時は、グラフ縦軸に目を凝らすことになる(クリックするとその時点の値がみれてほしい)
-    - 作りが古い。
-    - Tempalte設定画面が複雑。
-    - Cacti職人が必要。
-    - 過去データが時間集約される(RRDファイルの仕様)
 - [Prometheus](https://github.com/prometheus)
 
 --
@@ -25,20 +12,18 @@ Welcome to the netops-tips wiki!
  * そこらへんMRTG, Cactiはどうなっている？
 
 # 手順書作成ツール
-- Python + Jinja2(Template Engine)でテキスト形式で出力
-  - good point
-  - bad point
-    - 自前CLIだと、なかなかみんな使ってくれない
-- Excelマクロ
-  - good point
-    - ITスキルの弱い人でも使ってくれる
-  - bad point
-    - ファイルが激重。開くたびにうんざり。
+- Template Engineでルータコンフィグ/手順書を自動生成
+  - 参考
+    - [Network Engineer のためのTemplate Engine活用術](http://qiita.com/taijijiji/items/3d9d113c056a4488c32e)
+- Excel + マクロ
 
 # BGP関連ツール
 ## BGPデーモン
 - [Quagga](https://github.com/opensourcerouting/quagga)
   - C言語
+  - 参考
+    - [QuaggaでBGP Route Serverを作ってみた](http://qiita.com/taijijiji/items/3cc84660d7648f026159)
+    - [VagrantでQuaggaを複数台作ってBGP](http://qiita.com/taijijiji/items/4cdb62317896f5509101)
 - [BIRD](https://gitlab.labs.nic.cz/labs/bird/tree/master)
   - C言語
 - [GoBGP](https://github.com/osrg/gobgp)
