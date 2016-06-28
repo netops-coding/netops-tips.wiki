@@ -1,5 +1,7 @@
 Welcome to the netops-tips wiki!
 
+NetOpsCodingのSlack Teamには[こちら(https://docs.google.com/a/idcf.jp/forms/d/1PxKlivU7cpjp_unEGyUmjWIzXUv_k6EkeVo-uWv07gY/prefill)から申し込みできます。
+
 # 監視ツール
 - [RRDtool](http://oss.oetiker.ch/rrdtool/index.en.html)
 - [Sensu](https://github.com/sensu/sensu)
