@@ -44,7 +44,7 @@ NetOpsCodingのSlack Teamには [こちら](https://docs.google.com/forms/d/1PxK
   - [やってみよう NETCONF](http://codeout.hatenablog.com/entry/2014/10/30/224405)
     - Ruby + Juniper Networks 製の NETCONF client ライブラリ
   - [ソフトウェアからルータにNETCONF(ncclient)で設定してみる](http://qiita.com/taijijiji/items/394d6af5a71834c4e48a)
-    - Python + nclient 
+    - Python + ncclient 
 
 # BGP関連ツール
 ## BGPデーモン
