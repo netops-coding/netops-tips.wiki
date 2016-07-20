@@ -2,13 +2,19 @@ Welcome to the netops-tips wiki!
 
 NetOpsCodingのSlack Teamには [こちら](https://docs.google.com/forms/d/1PxKlivU7cpjp_unEGyUmjWIzXUv_k6EkeVo-uWv07gY/viewform) から申し込みできます。
 
-# 監視ツール
+# 可視化ツール
 - [RRDtool](http://oss.oetiker.ch/rrdtool/index.en.html)
 - [Sensu](https://github.com/sensu/sensu)
 - [MRTG](http://oss.oetiker.ch/mrtg/index.en.html)
 - [Cacti](http://www.cacti.net/)
 - [Prometheus](https://github.com/prometheus)
 - [Grafana](http://grafana.org/)
+- 参考
+  - [Monitoring Intelligence Microsoft北島さん発表資料](http://www.slideshare.net/netopscoding/monitoring-intelligence)
+  - [ネットワークメトリクスを視覚化してみた（collectd + Graphite + Grafana）](http://qiita.com/kooshin/items/cbab9dd3fc7b1f4eed81)
+    - collectd, Graphite, Grafanaを利用した例
+  - [GrafanaとInfluxDBでネットワークリソースの視覚化](http://qiita.com/kooshin/items/a770c6df33fe2ffb2d0b)
+    - Grafana, InfluxDBを利用した例
 
 --
 * データの収集, 蓄積(DB), 描画は疎結合にしておくべき?
@@ -20,6 +26,8 @@ NetOpsCodingのSlack Teamには [こちら](https://docs.google.com/forms/d/1PxK
   - 参考
     - [Network Engineer のためのTemplate Engine活用術](http://qiita.com/taijijiji/items/3d9d113c056a4488c32e)
       - Python + Jinja2の例
+    - [ネットワークエンジニアのためのテンプレートエンジン（Ruby/ERB版）] (http://qiita.com/kooshin/items/19ad6c60b0a93b220e98)
+      - Ruby + ERBの例
 
 # ルータ設定ツール
 ## SSH/Telnetツールを使ったルータ設定
