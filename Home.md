@@ -1,6 +1,15 @@
-Welcome to the netops-tips wiki!
+Welcome to NetOpsCoding and the netops-tips wiki!
 
 NetOpsCodingのSlack Teamには [こちら](https://docs.google.com/forms/d/1PxKlivU7cpjp_unEGyUmjWIzXUv_k6EkeVo-uWv07gY/viewform) から申し込みできます。
+
+# 過去のイベント
+- [NetOpsCoding#4](https://atnd.org/events/82204)
+- [NetOpsCoding#3](https://atnd.org/events/78025)
+- [NetOpsCoding#2](https://atnd.org/events/74772)
+- [NetOpsCoding#1](https://atnd.org/events/70253)
+
+- [NetOpsCoding Advent Calendar 2016](http://qiita.com/advent-calendar/2016/netopscoding)
+- [NetOpsCoding Advent Calendar 2015](http://qiita.com/advent-calendar/2015/netopscoding)
 
 # 可視化ツール
 - [RRDtool](http://oss.oetiker.ch/rrdtool/index.en.html)
