@@ -2,7 +2,7 @@ Welcome to NetOpsCoding and the netops-tips wiki!
 
 NetOpsCodingのSlack Teamには [こちら](https://docs.google.com/forms/d/1PxKlivU7cpjp_unEGyUmjWIzXUv_k6EkeVo-uWv07gY/viewform) から申し込みできます。
 
-# 過去のイベント
+過去のイベント
 - [NetOpsCoding#4](https://atnd.org/events/82204)
 - [NetOpsCoding#3](https://atnd.org/events/78025)
 - [NetOpsCoding#2](https://atnd.org/events/74772)
